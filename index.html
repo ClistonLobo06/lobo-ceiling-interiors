@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOBO CEILING &amp; INTERIORS | Crafting Beautiful Spaces</title>
+  <meta
+    name="description"
+    content="LOBO Ceiling & Interiors specializes in luxury gypsum ceilings, acoustic fiber ceilings, architectural grid ceilings, PVC ceilings, and bespoke interior ceiling design and installation."
+  />
+  <meta
+    name="keywords"
+    content="Lobo Ceiling and Interiors, gypsum ceiling, false ceiling, fiber ceiling, grid ceiling, PVC ceiling, cove lighting, interior ceiling design"
+  />
+  <meta name="theme-color" content="#171918" />
+
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="LOBO CEILING &amp; INTERIORS | Ceilings That Define Elegance" />
+  <meta
+    property="og:description"
+    content="Transform your spaces with premium ceiling and interior solutions, crafted with precision and designed for perfection."
+  />
+  <meta property="og:image" content="assets/images/project-vamadapadav-hall-2.jpg" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "LOBO CEILING & INTERIORS",
+      "description": "Crafting Beautiful Spaces. Specialists in Gypsum, Fiber, Grid, and PVC ceiling design and installation.",
+      "slogan": "Crafting Beautiful Spaces."
+    }
+  </script>
+
+  <!-- Inline Architectural SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171918'/%3E%3Crect x='10' y='10' width='44' height='44' fill='none' stroke='%23C6A46B' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia, serif' font-size='26' fill='%23F5F2EC'%3EL%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Playfair Display & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..500&family=Playfair+Display:ital,wght@0,400..700;1,400..600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Pre-paint intro check to avoid flash when intro already played in session -->
+  <script>
+    (function () {
+      try {
+        var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var seen = sessionStorage.getItem("lobo_intro_seen") === "1";
+        if (reduced || seen) {
+          document.documentElement.classList.add("intro-skipped");
+        } else {
+          document.documentElement.classList.add("intro-active");
+        }
+      } catch (e) {
+        document.documentElement.classList.add("intro-skipped");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Accessibility Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- First-Visit Architectural Intro Overlay -->
+  <div id="intro-overlay" class="intro-overlay" aria-hidden="true">
+    <div class="intro-inner">
+      <div class="intro-logo-wrap">
+        <span class="intro-logo">LOBO</span>
+      </div>
+      <div class="intro-line"></div>
+      <div class="intro-sub-wrap">
+        <span class="intro-sub">CEILING &amp; INTERIORS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Navigation -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="LOBO Ceiling & Interiors Home">
+        <span class="brand-wordmark">LOBO<span class="brand-dot">.</span></span>
+        <span class="brand-subtext">CEILING &amp; INTERIORS</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Our Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-gold-outline nav-cta">Get a Quote</a>
+        <button
+          id="mobile-menu-toggle"
+          class="hamburger"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+      <div class="mobile-drawer-header">
+        <span class="brand-wordmark">LOBO<span class="brand-dot">.</span></span>
+        <span class="mobile-tagline" data-config="brand.tagline">Crafting Beautiful Spaces.</span>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link" data-drawer-link>Home</a></li>
+        <li><a href="#services" class="mobile-nav-link" data-drawer-link>Services</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-drawer-link>Our Projects</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-drawer-link>Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="#contact" class="btn btn-gold mobile-quote-btn" data-drawer-link>Get a Quote</a>
+        <div class="mobile-contact-meta">
+          <a href="#" class="mobile-meta-link" data-config-phone></a>
+          <p class="mobile-meta-address" data-config="contact.locationAddress"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-label="Hero">
+      <div class="hero-media">
+        <img
+          src="assets/images/project-vamadapadav-hall-2.jpg"
+          alt="Full-span acoustic grid ceiling with recessed LED troffers, warm cove illumination, and wood-finish PVC border by Lobo Ceiling & Interiors"
+          class="hero-img"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text-block">
+          <p class="eyebrow hero-reveal" style="--reveal-delay: 0.1s">
+            <span class="eyebrow-line"></span>
+            <span data-config="brand.tagline">Crafting Beautiful Spaces.</span>
+          </p>
+          <h1 class="hero-title hero-reveal" style="--reveal-delay: 0.25s">
+            Ceilings That<br />Define <em>Elegance.</em>
+          </h1>
+          <p class="hero-subtitle hero-reveal" style="--reveal-delay: 0.4s">
+            Transform your spaces with premium ceiling and interior solutions, crafted with precision and designed for perfection.
+          </p>
+          <div class="hero-actions hero-reveal" style="--reveal-delay: 0.55s">
+            <a href="#projects" class="btn btn-gold">Explore Our Work</a>
+            <a href="#contact" class="btn btn-ghost">Get a Free Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#services" class="scroll-indicator" aria-label="Scroll to Services">
+        <span class="scroll-text">Scroll</span>
+        <span class="scroll-track"><span class="scroll-thumb"></span></span>
+      </a>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-header-left">
+            <p class="section-kicker">OUR EXPERTISE</p>
+            <h2 class="section-title">Architectural Ceiling Systems</h2>
+          </div>
+          <p class="section-lead">
+            From sculpted residential cove ceilings to acoustically engineered commercial installations, every plane above is crafted as an architectural centerpiece.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1: PVC Fiber Ceiling -->
+          <article class="service-card reveal-up" style="--stagger: 0s">
+            <div class="service-media">
+              <img
+                src="assets/images/service-pvc-fiber.jpg"
+                alt="Grooved interlocking PVC fiber ceiling panels in dark walnut, golden teak, and deep rosewood finishes"
+                loading="lazy"
+              />
+              <span class="service-index">01</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">PVC FIBER CEILING</h3>
+              <p class="service-desc">
+                Interlocking wood-grain, fluted, and matte PVC fiber ceiling panels engineered for stylish, moisture-proof, maintenance-free interiors.
+              </p>
+              <ul class="service-spec-list" aria-label="PVC Fiber Ceiling varieties and finishes">
+                <li><strong>Wood-Grain Grooved Panels:</strong> Dark Walnut, Golden Teak &amp; Deep Rosewood</li>
+                <li><strong>Fluted &amp; Multi-Groove Profiles:</strong> Architectural slat &amp; V-groove designs</li>
+                <li><strong>Matte, Glossy &amp; Marble Finishes:</strong> Pure White, Ivory, Stone &amp; Metallic trims</li>
+                <li><strong>Heavy-Duty Interlocking Planks:</strong> 10&quot; &amp; 12&quot; widths, 8mm–10mm thickness</li>
+                <li><strong>100% Waterproof &amp; Termite-Proof:</strong> Ideal for living spaces, halls, kitchens &amp; corridors</li>
+              </ul>
+              <button
+                type="button"
+                class="service-link"
+                data-service-modal="pvc-fiber"
+                aria-label="Explore more about PVC Fiber Ceiling"
+              >
+                <span>Explore More</span>
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 2: Grid Ceiling -->
+          <article class="service-card reveal-up" style="--stagger: 0.12s">
+            <div class="service-media">
+              <img
+                src="assets/images/project-st-philomena-auditorium.jpg"
+                alt="Completed 2x2 modular grid ceiling installation with wood-finish PVC perimeter border"
+                loading="lazy"
+              />
+              <span class="service-index">02</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">GRID CEILING</h3>
+              <p class="service-desc">
+                Precision modular 2&times;2 grid ceiling installations in Plane T-grid and Fut black-line profiles for offices, halls, and commercial spaces.
+              </p>
+              <ul class="service-spec-list" aria-label="Grid Ceiling systems and specifications">
+                <li><strong>Plane Grid Ceiling:</strong> 15mm / 24mm flush exposed flat T-grid system</li>
+                <li><strong>Fut Grid (Black Line):</strong> 24mm / 32mm recessed black-line shadow groove</li>
+                <li><strong>Acoustic &amp; Gypsum Tiles:</strong> Mineral fiber, calcium silicate &amp; laminated tiles</li>
+                <li><strong>Integrated Utilities:</strong> Effortless access for LED troffers, fans, HVAC &amp; wiring</li>
+                <li><strong>Commercial &amp; Hall Grade:</strong> Fast installation for offices, schools &amp; auditoriums</li>
+              </ul>
+              <button
+                type="button"
+                class="service-link"
+                data-service-modal="grid"
+                aria-label="Explore more about Grid Ceiling"
+              >
+                <span>Explore More</span>
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Grid Ceiling Profiles Comparison: Plane Grid vs. Fut Grid -->
+        <div class="grid-profiles reveal-up">
+          <div class="grid-profiles-header">
+            <div>
+              <p class="section-kicker">GRID CEILING PROFILES</p>
+              <h3 class="grid-profiles-title">Plane Grid vs. Fut Grid Ceiling</h3>
+            </div>
+            <p class="grid-profiles-lead">
+              Choose between classic flush exposed T-grid runners or recessed black-line Fut silhouette channels to match your architectural aesthetic.
+            </p>
+          </div>
+
+          <div class="grid-profiles-grid">
+            <article class="grid-profile-card">
+              <div class="grid-profile-media">
+                <img
+                  src="assets/images/grid-plane.jpg"
+                  alt="Plane Grid Ceiling featuring flat exposed T-grid runners and smooth modular tiles"
+                  loading="lazy"
+                />
+                <span class="grid-profile-badge">24mm / 15mm Flat T-Grid</span>
+              </div>
+              <div class="grid-profile-body">
+                <h4 class="grid-profile-name">Plane Grid Ceiling</h4>
+                <p class="grid-profile-desc">
+                  Clean, flush exposed T-grid framing that seats ceiling tiles level with the runner face for bright, uniform commercial and institutional interiors.
+                </p>
+                <ul class="grid-profile-specs">
+                  <li>Smooth flat-tee runner profile in crisp architectural white</li>
+                  <li>Quick lift-and-access convenience for wiring, HVAC &amp; lighting</li>
+                  <li>Ideal for offices, classrooms, clinics, and large auditoriums</li>
+                </ul>
+                <a
+                  href="#contact"
+                  class="service-link"
+                  data-quote-service="Grid Ceiling — Plane Grid"
+                >
+                  <span>Enquire Plane Grid</span>
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="grid-profile-card">
+              <div class="grid-profile-media">
+                <img
+                  src="assets/images/grid-fut.jpg"
+                  alt="Fut Grid Ceiling with 24mm and 32mm recessed black-line shadow groove between tiles"
+                  loading="lazy"
+                />
+                <span class="grid-profile-badge">24mm / 32mm Black-Line Groove</span>
+              </div>
+              <div class="grid-profile-body">
+                <h4 class="grid-profile-name">Fut Grid Ceiling (Black Line)</h4>
+                <p class="grid-profile-desc">
+                  Architectural Fut silhouette grid profile featuring a precision recessed black-line reveal slot along every runner—adding depth, contrast, and crisp geometry.
+                </p>
+                <ul class="grid-profile-specs">
+                  <li>Available in 24mm and 32mm grooved black-line profiles</li>
+                  <li>Creates sharp shadow-gap definition across acoustic fiber tiles</li>
+                  <li>Ideal for executive boardrooms, showrooms, and modern lounges</li>
+                </ul>
+                <a
+                  href="#contact"
+                  class="service-link"
+                  data-quote-service="Grid Ceiling — Fut Grid (Black Line)"
+                >
+                  <span>Enquire Fut Grid</span>
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Gallery Section -->
+    <section id="projects" class="section section-beige">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div class="section-header-left">
+            <p class="section-kicker">PORTFOLIO</p>
+            <h2 class="section-title">Curated Installations</h2>
+          </div>
+          <p class="section-lead">
+            Explore our completed Grid and Fiber ceiling installations—click any project to inspect craftsmanship details up close.
+          </p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="filter-bar reveal-up" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="grid" role="tab" aria-selected="false">Grid Ceiling</button>
+          <button type="button" class="filter-btn" data-filter="fiber" role="tab" aria-selected="false">Fiber Ceiling</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div id="projects-grid" class="projects-grid">
+          <article
+            class="project-card reveal-up"
+            data-categories="grid fiber"
+            data-index="0"
+          >
+            <button type="button" class="project-trigger" aria-label="View project: St. Philomena College Auditorium">
+              <img
+                src="assets/images/project-st-philomena-auditorium.jpg"
+                alt="St. Philomena Pre-University College auditorium 2x2 grid and fiber ceiling installation"
+                loading="lazy"
+              />
+              <div class="project-overlay">
+                <span class="project-meta">Grid &amp; Fiber Ceiling &bull; Puttur</span>
+                <h3 class="project-title">St. Philomena College Auditorium</h3>
+                <span class="project-action">Inspect Project +</span>
+              </div>
+            </button>
+          </article>
+
+          <article
+            class="project-card reveal-up"
+            data-categories="grid fiber"
+            data-index="1"
+          >
+            <button type="button" class="project-trigger" aria-label="View project: Vamadapadav Hall">
+              <img
+                src="assets/images/project-vamadapadav-hall-1.jpg"
+                alt="Vamadapadav Hall 2x2 grid and fiber ceiling installation"
+                loading="lazy"
+              />
+              <div class="project-overlay">
+                <span class="project-meta">Grid &amp; Fiber Ceiling &bull; Vamadapadav</span>
+                <h3 class="project-title">Vamadapadav Hall</h3>
+                <span class="project-action">Inspect Project +</span>
+              </div>
+            </button>
+          </article>
+
+          <article
+            class="project-card reveal-up"
+            data-categories="grid"
+            data-index="2"
+          >
+            <button type="button" class="project-trigger" aria-label="View project: Plane Grid Ceiling Profile">
+              <img
+                src="assets/images/grid-plane.jpg"
+                alt="Plane Grid Ceiling featuring flat exposed T-grid runners and smooth modular tiles"
+                loading="lazy"
+              />
+              <div class="project-overlay">
+                <span class="project-meta">Grid Ceiling &bull; Flat T-Grid Profile</span>
+                <h3 class="project-title">Plane Grid Ceiling</h3>
+                <span class="project-action">Inspect Project +</span>
+              </div>
+            </button>
+          </article>
+
+          <article
+            class="project-card reveal-up"
+            data-categories="grid fiber"
+            data-index="3"
+          >
+            <button type="button" class="project-trigger" aria-label="View project: Fut Grid Black-Line Ceiling">
+              <img
+                src="assets/images/grid-fut.jpg"
+                alt="Fut Grid Ceiling with 24mm and 32mm recessed black-line shadow groove between tiles"
+                loading="lazy"
+              />
+              <div class="project-overlay">
+                <span class="project-meta">Grid &amp; Fiber &bull; 24mm / 32mm Black Line</span>
+                <h3 class="project-title">Fut Grid Ceiling</h3>
+                <span class="project-action">Inspect Project +</span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="section section-dark">
+      <div class="container">
+        <div class="section-header section-header--dark reveal-up">
+          <div class="section-header-left">
+            <p class="section-kicker">THE LOBO DIFFERENCE</p>
+            <h2 class="section-title">Built on Craft, Defined by Trust.</h2>
+          </div>
+          <p class="section-lead">
+            Six non-negotiable standards that elevate every square foot we touch.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal-up" style="--stagger: 0s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35">
+                <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" stroke-linejoin="round" />
+                <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Quality Materials</h3>
+            <p class="feature-desc">
+              Certified moisture-resistant boards, high-gauge GI framing, acoustic mineral fibers, and UV-stable architectural PVC finishes.
+            </p>
+          </article>
+
+          <article class="feature-card reveal-up" style="--stagger: 0.08s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35">
+                <path d="M3 20h18M6 16l10-10 2 2-10 10H6v-2z" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M14 8l2 2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Skilled Workmanship</h3>
+            <p class="feature-desc">
+              Dedicated installation specialists trained in laser alignment, crisp bevels, curved profiles, and concealed lighting channels.
+            </p>
+          </article>
+
+          <article class="feature-card reveal-up" style="--stagger: 0.16s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35">
+                <rect x="3" y="4" width="18" height="16" rx="1" />
+                <path d="M3 10h18M10 10v10" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Modern Designs</h3>
+            <p class="feature-desc">
+              Minimalist floating planes, recessed magnetic tracks, architectural coves, and acoustic baffles tailored to contemporary spaces.
+            </p>
+          </article>
+
+          <article class="feature-card reveal-up" style="--stagger: 0.24s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35">
+                <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke-linecap="round" />
+                <circle cx="12" cy="12" r="3.5" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Professional Finishing</h3>
+            <p class="feature-desc">
+              Smooth multi-coat skim finishing, shadow-free jointing, and clean edge trims that look immaculate under indirect cove lighting.
+            </p>
+          </article>
+
+          <article class="feature-card reveal-up" style="--stagger: 0.32s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35">
+                <path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.65-7 10-7 10z" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Customer Satisfaction</h3>
+            <p class="feature-desc">
+              Transparent estimates, attentive site communication, and meticulous protection of your existing floors and furnishings.
+            </p>
+          </article>
+
+          <article class="feature-card reveal-up" style="--stagger: 0.4s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3.5 2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Reliable Service</h3>
+            <p class="feature-desc">
+              Disciplined project scheduling, accountable site supervision, and responsive post-installation support you can depend on.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-beige">
+      <div class="container contact-grid">
+        <div class="contact-info reveal-up">
+          <p class="section-kicker">GET IN TOUCH</p>
+          <h2 class="section-title">Let's Create Something Beautiful.</h2>
+          <p class="contact-lead">
+            Planning a new residence, renovating an interior, or outfitting a commercial workspace? Share your vision and our ceiling specialists will prepare a tailored consultation.
+          </p>
+
+          <div class="contact-cards">
+            <a href="#" class="contact-detail-card" data-config-phone-card>
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">Call Studio</span>
+                <span class="contact-detail-value" data-config="contact.phoneDisplay">+91 94491 71943</span>
+              </div>
+            </a>
+
+            <a href="#" target="_blank" rel="noopener noreferrer" class="contact-detail-card" data-config-whatsapp-card>
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">WhatsApp Direct</span>
+                <span class="contact-detail-value" data-config="contact.whatsappDisplay">+91 89702 15904</span>
+                <span class="contact-detail-sub">Instant Project Enquiry &rarr;</span>
+              </div>
+            </a>
+
+            <a href="mailto:loboelectricals@gmail.com" class="contact-detail-card" data-config-email-card>
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3" y="5" width="18" height="14" rx="1.5" />
+                  <path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">Email Studio</span>
+                <span class="contact-detail-value" data-config="contact.email">loboelectricals@gmail.com</span>
+              </div>
+            </a>
+
+            <div class="contact-detail-card">
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" />
+                  <circle cx="12" cy="9.5" r="2.2" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-detail-label" data-config="contact.locationTitle">Design Studio &amp; Showroom</span>
+                <span class="contact-detail-value" data-config="contact.locationAddress">Hegde Enclave, Ground Floor, Polali Dwara, BC Road, Mangalore-574211, Karnataka</span>
+                <span class="contact-detail-sub" data-config="contact.hours">Mon – Sat: 9:30 AM – 7:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-up" style="--stagger: 0.12s">
+          <form id="enquiry-form" class="enquiry-form" novalidate>
+            <div class="form-header">
+              <h3 class="form-title">Request a Free Quote</h3>
+              <p class="form-subtitle">Your enquiry opens directly in WhatsApp with your project details prefilled.</p>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-name" class="form-label">Customer Name <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="customer-name"
+                name="customerName"
+                class="form-input"
+                placeholder="e.g., Arjun Mehta"
+                autocomplete="name"
+                required
+              />
+              <span class="form-error" id="error-name" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-phone" class="form-label">Phone Number <span aria-hidden="true">*</span></label>
+              <input
+                type="tel"
+                id="customer-phone"
+                name="customerPhone"
+                class="form-input"
+                placeholder="e.g., +91 98765 43210"
+                autocomplete="tel"
+                required
+              />
+              <span class="form-error" id="error-phone" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="service-required" class="form-label">Service Required <span aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="service-required" name="serviceRequired" class="form-input form-select" required>
+                  <option value="" disabled selected>Select a ceiling or interior service</option>
+                  <option value="PVC Fiber Ceiling">PVC Fiber Ceiling</option>
+                  <option value="Grid Ceiling">Grid Ceiling</option>
+                  <option value="Grid Ceiling — Plane Grid">Grid Ceiling — Plane Grid</option>
+                  <option value="Grid Ceiling — Fut Grid (Black Line)">Grid Ceiling — Fut Grid (Black Line)</option>
+                  <option value="Interior Ceiling Design & Installation">Interior Ceiling Design &amp; Installation</option>
+                </select>
+              </div>
+              <span class="form-error" id="error-service" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="project-message" class="form-label">Project Message <span aria-hidden="true">*</span></label>
+              <textarea
+                id="project-message"
+                name="projectMessage"
+                class="form-input form-textarea"
+                rows="4"
+                placeholder="Tell us about your space, approximate area (sq. ft.), or design preferences..."
+                required
+              ></textarea>
+              <span class="form-error" id="error-message" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-dark btn-submit">
+              <span>Send Enquiry via WhatsApp</span>
+              <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden>
+              <p class="form-feedback-text">
+                Your enquiry is ready! If WhatsApp didn't open automatically, click below to launch the chat.
+              </p>
+              <a id="whatsapp-fallback-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                Open WhatsApp Chat
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo footer-logo">
+            <span class="brand-wordmark">LOBO<span class="brand-dot">.</span></span>
+            <span class="brand-subtext">CEILING &amp; INTERIORS</span>
+          </a>
+          <p class="footer-tagline" data-config="brand.tagline">Crafting Beautiful Spaces.</p>
+          <p class="footer-desc" data-config="brand.description">
+            Bespoke architectural ceiling design and precision installation for luxury residences, executive offices, and contemporary commercial interiors.
+          </p>
+          <div class="social-links">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="social-link" data-config-social="instagram" aria-label="LOBO Ceiling & Interiors on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="social-link" data-config-social="facebook" aria-label="LOBO Ceiling & Interiors on Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Our Projects</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">PVC Fiber Ceiling</a></li>
+            <li><a href="#projects" data-filter-jump="grid">Grid Ceiling (Plane &amp; Fut)</a></li>
+            <li><a href="#projects" data-filter-jump="fiber">Fiber Ceiling</a></li>
+            <li><a href="#contact" data-quote-service="Grid Ceiling — Plane Grid">Plane Grid Ceiling</a></li>
+            <li><a href="#contact" data-quote-service="Grid Ceiling — Fut Grid (Black Line)">Fut Grid Ceiling</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Studio Contact</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <span class="footer-contact-label">Call</span>
+              <a href="#" data-config-phone>+91 94491 71943</a>
+            </li>
+            <li>
+              <span class="footer-contact-label">WhatsApp</span>
+              <a href="#" target="_blank" rel="noopener noreferrer" data-config-whatsapp>+91 89702 15904</a>
+            </li>
+            <li>
+              <span class="footer-contact-label">Email</span>
+              <a href="mailto:loboelectricals@gmail.com" data-config-email>loboelectricals@gmail.com</a>
+            </li>
+            <li>
+              <span class="footer-contact-label">Location</span>
+              <span data-config="contact.locationAddress">Hegde Enclave, Ground Floor, Polali Dwara, BC Road, Mangalore-574211, Karnataka</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="copyright-year">2026</span> <span data-config="brand.fullName">LOBO CEILING &amp; INTERIORS</span>. All rights reserved.
+        </p>
+        <p class="footer-craft">Crafting Beautiful Spaces.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Project Gallery -->
+  <div id="lightbox" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Project Image Lightbox" hidden>
+    <div class="lightbox-container">
+      <button type="button" id="lightbox-close" class="modal-close" aria-label="Close lightbox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+      <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-prev" aria-label="Previous project">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption class="lightbox-caption">
+          <div class="lightbox-meta-row">
+            <span id="lightbox-category" class="lightbox-category"></span>
+            <span id="lightbox-counter" class="lightbox-counter"></span>
+          </div>
+          <h3 id="lightbox-title" class="lightbox-title"></h3>
+          <p id="lightbox-desc" class="lightbox-desc"></p>
+        </figcaption>
+      </figure>
+      <button type="button" id="lightbox-next" class="lightbox-nav lightbox-next" aria-label="Next project">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Service Detail Modal -->
+  <div id="service-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="service-modal-title" hidden>
+    <div class="service-modal-panel">
+      <button type="button" id="service-modal-close" class="modal-close modal-close--dark" aria-label="Close service details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="service-modal-grid">
+        <div class="service-modal-media">
+          <img id="service-modal-img" src="" alt="" />
+        </div>
+        <div class="service-modal-body">
+          <p class="section-kicker" id="service-modal-kicker">SERVICE SPECIFICATION</p>
+          <h3 id="service-modal-title" class="service-modal-title"></h3>
+          <p id="service-modal-desc" class="service-modal-desc"></p>
+          <h4 class="service-modal-subhead">Key Applications &amp; Craftsmanship</h4>
+          <ul id="service-modal-points" class="service-modal-points"></ul>
+          <div class="service-modal-actions">
+            <a id="service-modal-quote" href="#contact" class="btn btn-dark">Request a Quote</a>
+            <button id="service-modal-projects" type="button" class="btn btn-gold-outline-dark">View Projects</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
