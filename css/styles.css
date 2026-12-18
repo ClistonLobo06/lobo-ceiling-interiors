@@ -1499,36 +1499,6 @@ body.hero-ready .hero-reveal {
    Project Gallery Section
    ========================================================================== */
 
-.filter-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem;
-  margin-bottom: 2.25rem;
-}
-
-.filter-btn {
-  padding: 0.62rem 1.2rem;
-  font-size: 0.78rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  border: 1px solid rgba(23, 25, 24, 0.16);
-  color: var(--color-ink-muted);
-  background-color: transparent;
-  transition: all var(--transition-fast);
-}
-
-.filter-btn:hover {
-  border-color: var(--color-charcoal);
-  color: var(--color-charcoal);
-}
-
-.filter-btn.active {
-  background-color: var(--color-charcoal);
-  border-color: var(--color-charcoal);
-  color: var(--color-gold);
-}
-
 .projects-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -1566,10 +1536,6 @@ body.hero-ready .hero-reveal {
     min-height: 280px;
     max-height: 360px;
   }
-}
-
-.project-card.is-hidden {
-  display: none;
 }
 
 .project-trigger {

@@ -375,7 +375,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. Project Gallery Filtering & Lightbox
+     6. Project Gallery & Lightbox
      ------------------------------------------------------------------------ */
   const PROJECT_CATALOG = [
     {
@@ -416,7 +416,6 @@
   ];
 
   function initGalleryAndLightbox() {
-    const filterButtons = Array.from(document.querySelectorAll(".filter-btn"));
     const cards = Array.from(document.querySelectorAll("#projects-grid .project-card"));
 
     const lightbox = document.getElementById("lightbox");
@@ -429,39 +428,24 @@
     const lbPrev = document.getElementById("lightbox-prev");
     const lbNext = document.getElementById("lightbox-next");
 
-    let currentVisibleIndices = cards.map((_, i) => i);
     let activeSlides = [];
     let activePos = 0;
     let lastTrigger = null;
 
-    const applyFilter = (filter) => {
-      filterButtons.forEach((btn) => {
-        const isMatch = btn.dataset.filter === filter;
-        btn.classList.toggle("active", isMatch);
-        btn.setAttribute("aria-selected", String(isMatch));
-      });
-
-      currentVisibleIndices = [];
-      cards.forEach((card, idx) => {
-        const cats = (card.dataset.categories || "").split(/\s+/);
-        const show = filter === "all" || cats.includes(filter);
-        card.classList.toggle("is-hidden", !show);
-        if (show) {
-          card.classList.add("is-visible");
-          currentVisibleIndices.push(idx);
-        }
-      });
-    };
-
-    filterButtons.forEach((btn) => {
-      btn.addEventListener("click", () => applyFilter(btn.dataset.filter));
-    });
-
-    // Footer filter jump links
-    document.querySelectorAll("[data-filter-jump]").forEach((link) => {
-      link.addEventListener("click", () => {
-        applyFilter(link.dataset.filterJump);
-      });
+    const projectSlides = cards.map((card, idx) => {
+      const img = card.querySelector("img");
+      const meta = PROJECT_CATALOG[idx] || {
+        title: card.querySelector(".project-title")?.textContent || "Project",
+        category: card.querySelector(".project-meta")?.textContent || "",
+        desc: ""
+      };
+      return {
+        src: img.getAttribute("src"),
+        alt: img.getAttribute("alt") || meta.title,
+        category: meta.category,
+        title: meta.title,
+        desc: meta.desc
+      };
     });
 
     const renderLightboxSlide = (pos) => {
@@ -489,24 +473,7 @@
     };
 
     const openProjectLightbox = (cardIdx, triggerEl) => {
-      const slides = currentVisibleIndices.map((idx) => {
-        const card = cards[idx];
-        const img = card.querySelector("img");
-        const meta = PROJECT_CATALOG[idx] || {
-          title: card.querySelector(".project-title")?.textContent || "Project",
-          category: card.querySelector(".project-meta")?.textContent || "",
-          desc: ""
-        };
-        return {
-          src: img.getAttribute("src"),
-          alt: img.getAttribute("alt") || meta.title,
-          category: meta.category,
-          title: meta.title,
-          desc: meta.desc
-        };
-      });
-      const pos = currentVisibleIndices.indexOf(cardIdx);
-      openLightboxSlides(slides, pos >= 0 ? pos : 0, triggerEl);
+      openLightboxSlides(projectSlides, cardIdx, triggerEl);
     };
 
     const closeLightbox = () => {
@@ -540,7 +507,7 @@
       else if (e.key === "ArrowRight") renderLightboxSlide(activePos + 1);
     });
 
-    return { applyFilter, openLightboxSlides };
+    return { openLightboxSlides };
   }
 
   /* ------------------------------------------------------------------------
