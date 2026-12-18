@@ -399,6 +399,11 @@
       desc: "Full-span modular 2x2 grid and fiber ceiling system with recessed LED panel lighting and warm perimeter illumination."
     },
     {
+      title: "St. Francis Xavier Church Hall",
+      category: "Grid & Fiber Ceiling • Indabettu, Belthangady",
+      desc: "Full-span 2x2 modular grid and acoustic fiber ceiling framed by a sloped walnut-finish PVC perimeter border at St. Francis Xavier Church Hall, Indabettu, Belthangady."
+    },
+    {
       title: "Plane Grid Ceiling",
       category: "Grid Ceiling • Flat T-Grid Profile",
       desc: "Clean flush exposed 15mm / 24mm flat T-grid framing seating ceiling tiles level with the runner face for bright commercial and institutional spaces."
