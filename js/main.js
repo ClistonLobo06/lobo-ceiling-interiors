@@ -417,6 +417,11 @@
       title: "Mother of God Church, Mogarnad",
       category: "PVC Fiber Ceiling • Mogarnad",
       desc: "Pitched sanctuary ceiling crafted in warm wood-finish PVC fiber panels with flush recessed LED downlights over the main altar at Mother of God Church, Mogarnad."
+    },
+    {
+      title: "Mother of God Church Hall, Mogarnad",
+      category: "Grid & Fiber Ceiling • Mogarnad",
+      desc: "Expansive 2x2 modular grid and acoustic fiber hall ceiling accented with geometric terracotta-red tile patterns at Mother of God Church Hall, Mogarnad."
     }
   ];
 
