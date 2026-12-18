@@ -160,6 +160,26 @@ ul {
   align-items: center;
 }
 
+.intro-emblem {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 1rem;
+  opacity: 0;
+  transform: scale(0.9);
+  animation: introEmblemReveal 0.85s var(--ease-luxury) 0.05s forwards;
+}
+
+@keyframes introEmblemReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.88) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
 .intro-logo-wrap,
 .intro-sub-wrap {
   overflow: hidden;
@@ -383,9 +403,22 @@ ul {
 }
 
 .brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.78rem;
+  line-height: 1;
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.brand-text-group {
   display: flex;
   flex-direction: column;
-  line-height: 1;
 }
 
 .brand-wordmark {
