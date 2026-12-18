@@ -400,8 +400,18 @@
     },
     {
       title: "St. Francis Xavier Church Hall",
-      category: "Grid & Fiber Ceiling • Indabettu, Belthangady",
-      desc: "Full-span 2x2 modular grid and acoustic fiber ceiling framed by a sloped walnut-finish PVC perimeter border at St. Francis Xavier Church Hall, Indabettu, Belthangady."
+      category: "Grid & PVC Border • Indabettu, Belthangady",
+      desc: "Angled architectural view of the 2x2 modular grid and acoustic fiber ceiling framed by a sloped walnut-finish PVC perimeter border at St. Francis Xavier Church Hall, Indabettu, Belthangady."
+    },
+    {
+      title: "St. Francis Xavier Hall — Span",
+      category: "Full Hall Span • Indabettu, Belthangady",
+      desc: "Full symmetric hall perspective showing both dark walnut PVC perimeter soffits and the continuous 2x2 grid ceiling across St. Francis Xavier Church Hall, Indabettu, Belthangady."
+    },
+    {
+      title: "St. Francis Xavier Hall — Grid",
+      category: "2×2 Acoustic Grid • Indabettu, Belthangady",
+      desc: "Overhead detail of the precision-leveled 2x2 grid and fiber tile layout with dedicated lighting cutouts at St. Francis Xavier Church Hall, Indabettu, Belthangady."
     },
     {
       title: "Plane Grid Ceiling",
