@@ -1471,68 +1471,6 @@ body.hero-ready .hero-reveal {
 }
 
 /* ==========================================================================
-   Why Choose Us Section
-   ========================================================================== */
-
-.features-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
-}
-
-@media (min-width: 640px) {
-  .features-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (min-width: 1024px) {
-  .features-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
-  }
-}
-
-.feature-card {
-  background-color: var(--color-charcoal-soft);
-  border: 1px solid var(--color-border-light);
-  padding: 2.25rem 2rem;
-  transition: border-color var(--transition-fast), transform var(--transition-med), background-color var(--transition-fast);
-}
-
-.feature-card:hover {
-  border-color: var(--color-gold);
-  transform: translateY(-4px);
-  background-color: #252826;
-}
-
-.feature-icon {
-  width: 42px;
-  height: 42px;
-  color: var(--color-gold);
-  margin-bottom: 1.35rem;
-}
-
-.feature-icon svg {
-  width: 100%;
-  height: 100%;
-}
-
-.feature-title {
-  font-family: var(--font-heading);
-  font-size: 1.32rem;
-  font-weight: 500;
-  color: var(--color-white);
-  margin-bottom: 0.7rem;
-}
-
-.feature-desc {
-  font-size: 0.94rem;
-  color: var(--color-light-muted);
-  line-height: 1.65;
-}
-
-/* ==========================================================================
    Contact Section & WhatsApp Enquiry Form
    ========================================================================== */
 
@@ -1568,7 +1506,7 @@ body.hero-ready .hero-reveal {
   align-items: flex-start;
   gap: 1.15rem;
   padding: 1.35rem 1.4rem;
-  background-color: var(--color-white);
+  background-color: var(--color-beige);
   border: 1px solid rgba(23, 25, 24, 0.1);
   transition: border-color var(--transition-fast), transform var(--transition-fast);
 }
@@ -1585,7 +1523,7 @@ a.contact-detail-card:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--color-beige);
+  background-color: var(--color-white);
   color: var(--color-charcoal);
   border: 1px solid var(--color-gold-muted);
 }
@@ -1621,7 +1559,7 @@ a.contact-detail-card:hover {
 
 /* Form Card */
 .enquiry-form {
-  background-color: var(--color-white);
+  background-color: var(--color-beige);
   padding: clamp(1.75rem, 4vw, 3rem);
   border: 1px solid rgba(23, 25, 24, 0.1);
   box-shadow: 0 24px 60px rgba(23, 25, 24, 0.06);
@@ -1667,7 +1605,7 @@ a.contact-detail-card:hover {
 .form-input {
   width: 100%;
   padding: 0.88rem 1rem;
-  background-color: var(--color-beige);
+  background-color: var(--color-white);
   border: 1px solid rgba(23, 25, 24, 0.14);
   font-size: 0.96rem;
   color: var(--color-charcoal);
