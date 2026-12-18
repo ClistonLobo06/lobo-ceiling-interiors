@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="LOBO LE Monogram Logo">
   <rect width="120" height="120" rx="6" fill="#F5F2EC" />
   <rect x="2" y="2" width="116" height="116" rx="4" fill="none" stroke="#C6A46B" stroke-width="1.8" />
-  <polygon points="28.3,21 44.3,21 31.9,83 83.9,83 80.7,99 12.7,99" fill="#C4121E" />
-  <polygon points="52.3,21 102.3,21 99.7,34 64.7,34 63.1,42 90.1,42 87.7,54 60.7,54 59.1,62 94.1,62 91.5,75 41.5,75" fill="#131760" />
+  <polygon points="25.0,19 41.0,19 28.0,84 97.0,84 94.0,99 9.0,99" fill="#C4121E" />
+  <polygon points="48.6,21 94.6,21 92.2,33 61.2,33 59.4,42 83.4,42 81.0,54 57.0,54 55.2,63 86.2,63 83.6,76 37.6,76" fill="#131760" />
 </svg>
