@@ -412,6 +412,11 @@
       title: "St. Anthony's Church Hall, Bannur",
       category: "Grid & Fiber Ceiling • Bannur",
       desc: "Two-tone white and crimson-red 2x2 modular grid & fiber ceiling installation with symmetric LED panel troffers at St. Anthony's Church Hall, Bannur."
+    },
+    {
+      title: "Mother of God Church, Mogarnad",
+      category: "PVC Fiber Ceiling • Mogarnad",
+      desc: "Pitched sanctuary ceiling crafted in warm wood-finish PVC fiber panels with flush recessed LED downlights over the main altar at Mother of God Church, Mogarnad."
     }
   ];
 
