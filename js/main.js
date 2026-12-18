@@ -402,6 +402,11 @@
       title: "St. Francis Xavier Church Hall",
       category: "Grid & Fiber Ceiling • Indabettu, Belthangady",
       desc: "Full-span 2x2 modular grid and acoustic fiber ceiling framed by a sloped walnut-finish PVC perimeter border at St. Francis Xavier Church Hall, Indabettu, Belthangady."
+    },
+    {
+      title: "St. Anthony's Church, Bannur",
+      category: "Grid & Fiber Ceiling • Bannur",
+      desc: "Sanctuary and nave ceiling featuring a 2x2 acoustic grid & fiber system, warm walnut PVC altar canopy with recessed cove skylight tray, and flush downlights at St. Anthony's Church, Bannur."
     }
   ];
 
