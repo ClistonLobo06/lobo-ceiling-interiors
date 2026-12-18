@@ -641,7 +641,7 @@ ul {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center top;
   transform: scale(1.07);
   animation: heroZoom 16s ease-out forwards;
 }
