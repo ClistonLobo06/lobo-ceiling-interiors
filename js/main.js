@@ -407,6 +407,11 @@
       title: "St. Anthony's Church, Bannur",
       category: "Grid & Fiber Ceiling • Bannur",
       desc: "Sanctuary and nave ceiling featuring a 2x2 acoustic grid & fiber system, warm walnut PVC altar canopy with recessed cove skylight tray, and flush downlights at St. Anthony's Church, Bannur."
+    },
+    {
+      title: "St. Anthony's Church Hall, Bannur",
+      category: "Grid & Fiber Ceiling • Bannur",
+      desc: "Two-tone white and crimson-red 2x2 modular grid & fiber ceiling installation with symmetric LED panel troffers at St. Anthony's Church Hall, Bannur."
     }
   ];
 
