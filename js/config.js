@@ -11,7 +11,7 @@ window.LOBO_CONFIG = {
     fullName: "LOBO CEILING & INTERIORS",
     tagline: "Crafting Beautiful Spaces.",
     description:
-      "Bespoke architectural ceiling design and precision installation for luxury residences, executive offices, and contemporary commercial interiors."
+      "Reliable PVC fiber and grid ceiling design and installation for homes, churches, halls, schools, and commercial spaces."
   },
   contact: {
     // Digits only with country code, no '+' or spaces (e.g., "918970215904")
@@ -23,7 +23,7 @@ window.LOBO_CONFIG = {
     // Dialable tel URI
     phoneHref: "+919449171943",
     email: "loboelectricals@gmail.com",
-    locationTitle: "Design Studio & Showroom",
+    locationTitle: "Our Office",
     locationAddress: "Hegde Enclave, Ground Floor, Polali Dwara, BC Road, Mangalore-574211, Karnataka",
     hours: "Mon – Sat: 9:30 AM – 7:00 PM"
   },

@@ -26,7 +26,7 @@
       phoneDisplay: "+91 94491 71943",
       phoneHref: "+919449171943",
       email: "loboelectricals@gmail.com",
-      locationTitle: "Design Studio & Showroom",
+      locationTitle: "Our Office",
       locationAddress: "Hegde Enclave, Ground Floor, Polali Dwara, BC Road, Mangalore-574211, Karnataka",
       hours: "Mon – Sat: 9:30 AM – 7:00 PM"
     },
@@ -256,33 +256,33 @@
   const SERVICE_DETAILS = {
     "pvc-fiber": {
       kicker: "01 — PVC FIBER CEILING",
-      title: "PVC Fiber Ceiling Systems",
+      title: "PVC Fiber Ceiling",
       formValue: "PVC Fiber Ceiling",
       filterKey: "fiber",
       img: "assets/images/service-pvc-fiber.jpg",
       alt: "Grooved interlocking PVC fiber ceiling panels in dark walnut, golden teak, and rosewood",
-      desc: "High-density interlocking PVC & fiber ceiling planks delivering rich timber, fluted, matte, or marble finishes with zero dampness, zero termites, and rapid dust-free installation.",
+      desc: "Strong, moisture-resistant PVC fiber ceiling planks available in rich wood shades, fluted panels, plain whites, and marble finishes — installed quickly without mess or painting.",
       points: [
-        "Wood-Grain Grooved Panels: Dark Walnut, Golden Teak & Deep Rosewood",
-        "Fluted & Multi-Groove Profiles: Architectural slat & V-groove detailing",
-        "Solid & Decorative Range: Matte White, Ivory, Marble & Metallic trim planks",
-        "Heavy-Duty Specs: 10\" & 12\" panel widths, 8mm–10mm hollow multi-chamber build",
-        "100% waterproof, fire-retardant & termite-proof for halls, homes & corridors"
+        "Wood-Grain Shades: Dark Walnut, Golden Teak & Deep Rosewood",
+        "Fluted & Grooved Designs: Clean vertical and V-groove patterns",
+        "Plain, Glossy & Marble Looks: White, Ivory, Stone & Metallic strips",
+        "Standard Sizes: 10\" & 12\" wide planks (8mm–10mm thick)",
+        "100% waterproof, termite-proof & easy to wipe clean"
       ]
     },
     grid: {
       kicker: "02 — GRID CEILING",
-      title: "Architectural Grid Ceilings",
+      title: "Grid Ceiling",
       formValue: "Grid Ceiling",
       filterKey: "grid",
       img: "assets/images/project-st-philomena-auditorium.jpg",
-      alt: "Completed 2x2 modular grid ceiling installation with wood-finish PVC perimeter border",
-      desc: "Precision-aligned T-grid modular ceiling systems available in both Plane (flush exposed T-grid) and Fut (24mm / 32mm recessed black-line silhouette) profiles with effortless plenum access.",
+      alt: "Completed 2x2 grid ceiling installation with wood-finish PVC border",
+      desc: "Neat 2x2 ceiling tile systems available in both Plane Grid (flat white T-frame) and Fut Grid (24mm / 32mm black-line groove) so you can easily reach fans, lights, and wiring anytime.",
       points: [
-        "Plane Grid (15mm / 24mm flat T-grid) for bright, seamless commercial spans",
-        "Fut Grid (24mm / 32mm black-line reveal groove) for crisp shadow-line depth",
-        "Rapid installation & tool-free maintenance access for HVAC and wiring",
-        "Seamless integration with 2x2 LED troffers, diffusers & acoustic tiles"
+        "Plane Grid (15mm / 24mm flat white frame) for bright, clean rooms",
+        "Fut Grid (24mm / 32mm black-line groove) for sharp modern lines",
+        "Simple lift-out tiles for easy wiring, AC & light repairs",
+        "Works cleanly with acoustic fiber tiles and 2x2 LED panel lights"
       ]
     }
   };
@@ -390,38 +390,38 @@
   const PROJECT_CATALOG = [
     {
       title: "St. Philomena College Auditorium",
-      category: "Grid & Fiber Ceiling • Puttur",
-      desc: "Large-span 2x2 acoustic grid and fiber ceiling installation for St. Philomena Pre-University College, Puttur."
+      category: "Grid & PVC Border • Puttur",
+      desc: "Full-span 2x2 grid and fiber ceiling framed with a sloped wood-finish PVC border completed at St. Philomena Pre-University College, Puttur."
     },
     {
       title: "Vamadapadav Hall",
       category: "Grid & Fiber Ceiling • Vamadapadav",
-      desc: "Full-span modular 2x2 grid and fiber ceiling system with recessed LED panel lighting and warm perimeter illumination."
+      desc: "Large 2x2 grid and fiber hall ceiling with recessed LED panel lights, warm side strip lighting, and a wood-finish PVC border at Vamadapadav Hall."
     },
     {
       title: "St. Francis Xavier Church Hall",
-      category: "Grid & Fiber Ceiling • Indabettu, Belthangady",
-      desc: "Full-span 2x2 modular grid and acoustic fiber ceiling framed by a sloped walnut-finish PVC perimeter border at St. Francis Xavier Church Hall, Indabettu, Belthangady."
+      category: "Grid & PVC Border • Indabettu, Belthangady",
+      desc: "Full-hall 2x2 grid and fiber ceiling finished with a dark walnut PVC side border at St. Francis Xavier Church Hall, Indabettu, Belthangady."
     },
     {
       title: "St. Anthony's Church, Bannur",
-      category: "Grid & Fiber Ceiling • Bannur",
-      desc: "Sanctuary and nave ceiling featuring a 2x2 acoustic grid & fiber system, warm walnut PVC altar canopy with recessed cove skylight tray, and flush downlights at St. Anthony's Church, Bannur."
+      category: "Grid & PVC Ceiling • Bannur",
+      desc: "Church and altar ceiling featuring 2x2 grid tiles, a warm wood-finish PVC canopy, and soft recessed ceiling lights at St. Anthony's Church, Bannur."
     },
     {
       title: "St. Anthony's Church Hall, Bannur",
       category: "Grid & Fiber Ceiling • Bannur",
-      desc: "Two-tone white and crimson-red 2x2 modular grid & fiber ceiling installation with symmetric LED panel troffers at St. Anthony's Church Hall, Bannur."
+      desc: "Two-tone white and deep red 2x2 grid ceiling with bright recessed LED lights completed at St. Anthony's Church Hall, Bannur."
     },
     {
       title: "Mother of God Church, Mogarnad",
       category: "PVC Fiber Ceiling • Mogarnad",
-      desc: "Pitched sanctuary ceiling crafted in warm wood-finish PVC fiber panels with flush recessed LED downlights over the main altar at Mother of God Church, Mogarnad."
+      desc: "Wood-finish PVC fiber ceiling panels with square LED lights installed over the main altar at Mother of God Church, Mogarnad."
     },
     {
       title: "Mother of God Church Hall, Mogarnad",
       category: "Grid & Fiber Ceiling • Mogarnad",
-      desc: "Expansive 2x2 modular grid and acoustic fiber hall ceiling accented with geometric terracotta-red tile patterns at Mother of God Church Hall, Mogarnad."
+      desc: "Large 2x2 grid ceiling accented with classic red-brown pattern tile squares completed at Mother of God Church Hall, Mogarnad."
     }
   ];
 
