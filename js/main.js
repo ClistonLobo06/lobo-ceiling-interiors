@@ -272,6 +272,109 @@
   }
 
   /* ------------------------------------------------------------------------
+     5b. Gypsum Ceiling Service Gallery & Lightbox Triggers
+     ------------------------------------------------------------------------ */
+  const GYPSUM_CATALOG = [
+    {
+      title: "Layered Cove & Cross LED",
+      category: "Gypsum Ceiling • Cove & LED Bars",
+      desc: "Modern stepped gypsum ceiling with warm perimeter cove light and clean criss-cross LED strips in the center tray."
+    },
+    {
+      title: "Backlit Lattice & Chandelier Tray",
+      category: "Gypsum Ceiling • Backlit Border",
+      desc: "Bold dark geometric backlit border framing a crisp white gypsum centerpiece with soft cove glow and spotlights."
+    },
+    {
+      title: "Wood-Trim Cove & X-Panel Design",
+      category: "Gypsum Ceiling • Living Room Tray",
+      desc: "Warm wooden inner border paired with sculpted geometric X-cut gypsum panels, hidden warm strips, and space for fan and pendant lights."
+    },
+    {
+      title: "Concentric Circular Cove Ceiling",
+      category: "Gypsum Ceiling • Round Multi-Step",
+      desc: "Clean multi-ring circular gypsum ceiling featuring balanced recessed spotlights and bright indirect white cove light."
+    },
+    {
+      title: "Curved Drop with Wood Rafters",
+      category: "Gypsum Ceiling • Wood & Curve",
+      desc: "Soft rounded gypsum canopy accented with parallel dark wood beams for a cozy hall or living room finish."
+    },
+    {
+      title: "Radial Black & White Design",
+      category: "Gypsum Ceiling • Modern Radial",
+      desc: "Circular spoke-pattern gypsum ceiling in contrasting black and white panels with outer perimeter cove glow."
+    },
+    {
+      title: "Curved S-Scroll Chandelier Ceiling",
+      category: "Gypsum Ceiling • Decorative Curve",
+      desc: "Flowing S-shaped gypsum false ceiling crafted with dual circular bays to frame both a fan and a hanging chandelier."
+    },
+    {
+      title: "Floating Diamond Pinwheel Design",
+      category: "Gypsum Ceiling • Living Room",
+      desc: "Contemporary living room gypsum tray with an angled floating pinwheel centerpiece and soft warm backlighting."
+    },
+    {
+      title: "Floating Pads & Side Fins",
+      category: "Gypsum Ceiling • Twin-Fan Hall",
+      desc: "Clean rectangular gypsum ceiling anchored by dark wood fan boxes down the middle and stepped louver blocks along the sides."
+    },
+    {
+      title: "Rounded Bedroom Canopy Cove",
+      category: "Gypsum Ceiling • Master Bedroom",
+      desc: "Minimalist smooth-corner gypsum canopy with soft indirect warm lighting designed to frame a modern bedroom."
+    },
+    {
+      title: "Dual Square Wood Frame",
+      category: "Gypsum Ceiling • Minimalist Tray",
+      desc: "Balanced white gypsum tray accented by overlapping walnut square frames around the center fan."
+    },
+    {
+      title: "Round Chandelier Bay & Beam Lights",
+      category: "Gypsum Ceiling • Luxury Hall",
+      desc: "Two-tone slate-grey and cream gypsum ceiling combining a glowing circular chandelier bay with dark lit beam channels."
+    },
+    {
+      title: "Polygonal Floating Panels",
+      category: "Gypsum Ceiling • Geometric Modern",
+      desc: "Multi-faceted floating dark gypsum panels separated by warm backlit channels for a modern statement ceiling."
+    },
+    {
+      title: "Angled Cove Panels with Wood Slats",
+      category: "Gypsum Ceiling • LED & Wood Slats",
+      desc: "Sharp geometric gypsum islands illuminated by continuous warm strips and accented by triple dark-wood corner rafters."
+    }
+  ];
+
+  function initGypsumShowcase(galleryApi) {
+    const triggers = Array.from(document.querySelectorAll("#gypsum-grid .gypsum-trigger"));
+    if (!triggers.length || !galleryApi || typeof galleryApi.openLightboxSlides !== "function") return;
+
+    const slides = triggers.map((btn, i) => {
+      const img = btn.querySelector("img");
+      const meta = GYPSUM_CATALOG[i] || {
+        title: btn.querySelector(".gypsum-title")?.textContent || "Gypsum Ceiling Design",
+        category: "Gypsum Ceiling",
+        desc: ""
+      };
+      return {
+        src: img ? img.getAttribute("src") : "",
+        alt: img ? img.getAttribute("alt") : meta.title,
+        category: meta.category,
+        title: meta.title,
+        desc: meta.desc
+      };
+    });
+
+    triggers.forEach((btn, idx) => {
+      btn.addEventListener("click", () => {
+        galleryApi.openLightboxSlides(slides, idx, btn);
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      6. Project Gallery Filtering & Lightbox
      ------------------------------------------------------------------------ */
   const PROJECT_CATALOG = [
@@ -548,7 +651,8 @@
     initIntro();
     initNavigation();
     initScrollReveals();
-    initGalleryAndLightbox();
+    const galleryApi = initGalleryAndLightbox();
+    initGypsumShowcase(galleryApi);
     initQuoteServiceLinks();
     initEnquiryForm();
   });

@@ -1216,6 +1216,153 @@ body.hero-ready .hero-reveal {
   background-color: var(--color-gold);
 }
 
+/* Gypsum Ceiling Service Showcase */
+.gypsum-services {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+  padding-top: clamp(2.75rem, 5.5vw, 4rem);
+  border-top: 1px solid rgba(23, 25, 24, 0.12);
+  scroll-margin-top: 5.5rem;
+}
+
+.gypsum-highlights-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.75rem;
+  background-color: var(--color-beige);
+  border: 1px solid rgba(23, 25, 24, 0.08);
+}
+
+.gypsum-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1.5rem;
+}
+
+.gypsum-highlights li {
+  position: relative;
+  padding-left: 0.95rem;
+  font-size: 0.85rem;
+  color: var(--color-ink);
+}
+
+.gypsum-highlights li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.52em;
+  width: 5px;
+  height: 5px;
+  background-color: var(--color-gold);
+}
+
+.gypsum-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8rem;
+}
+
+@media (min-width: 900px) {
+  .gypsum-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.15rem;
+  }
+}
+
+.gypsum-card {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: var(--color-charcoal);
+}
+
+@media (min-width: 900px) {
+  .gypsum-card--wide {
+    grid-column: span 2;
+    aspect-ratio: auto;
+    height: 100%;
+  }
+}
+
+.gypsum-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  overflow: hidden;
+}
+
+.gypsum-trigger img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-luxury);
+}
+
+.gypsum-card:hover .gypsum-trigger img {
+  transform: scale(1.06);
+}
+
+.gypsum-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(180deg, rgba(23, 25, 24, 0.02) 40%, rgba(23, 25, 24, 0.88) 100%);
+  transition: background 0.35s ease;
+}
+
+@media (min-width: 640px) {
+  .gypsum-overlay {
+    padding: 1.15rem;
+  }
+}
+
+.gypsum-card:hover .gypsum-overlay {
+  background: linear-gradient(180deg, rgba(23, 25, 24, 0.14) 10%, rgba(23, 25, 24, 0.92) 100%);
+}
+
+.gypsum-tag {
+  font-size: 0.62rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 0.2rem;
+}
+
+.gypsum-title {
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--color-white);
+  margin-bottom: 0.25rem;
+}
+
+@media (min-width: 640px) {
+  .gypsum-title {
+    font-size: 1.05rem;
+  }
+}
+
+.gypsum-action {
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(245, 242, 236, 0.84);
+  transition: color var(--transition-fast);
+}
+
+.gypsum-card:hover .gypsum-action {
+  color: var(--color-gold);
+}
+
 /* ==========================================================================
    About Section
    ========================================================================== */
