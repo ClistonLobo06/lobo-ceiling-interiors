@@ -251,42 +251,8 @@
   }
 
   /* ------------------------------------------------------------------------
-     5. Service Detail Modal & Quick Quote Pre-Selection
+     5. Quick Quote Service Pre-Selection
      ------------------------------------------------------------------------ */
-  const SERVICE_DETAILS = {
-    "pvc-fiber": {
-      kicker: "01 — PVC FIBER CEILING",
-      title: "PVC Fiber Ceiling",
-      formValue: "PVC Fiber Ceiling",
-      filterKey: "fiber",
-      img: "assets/images/service-pvc-fiber.jpg",
-      alt: "Grooved interlocking PVC fiber ceiling panels in dark walnut, golden teak, and rosewood",
-      desc: "Strong, moisture-resistant PVC fiber ceiling planks available in rich wood shades, fluted panels, plain whites, and marble finishes — installed quickly without mess or painting.",
-      points: [
-        "Wood-Grain Shades: Dark Walnut, Golden Teak & Deep Rosewood",
-        "Fluted & Grooved Designs: Clean vertical and V-groove patterns",
-        "Plain, Glossy & Marble Looks: White, Ivory, Stone & Metallic strips",
-        "Standard Sizes: 10\" & 12\" wide planks (8mm–10mm thick)",
-        "100% waterproof, termite-proof & easy to wipe clean"
-      ]
-    },
-    grid: {
-      kicker: "02 — GRID CEILING",
-      title: "Grid Ceiling",
-      formValue: "Grid Ceiling",
-      filterKey: "grid",
-      img: "assets/images/project-st-philomena-auditorium.jpg",
-      alt: "Completed 2x2 grid ceiling installation with wood-finish PVC border",
-      desc: "Neat 2x2 ceiling tile systems available in both Plane Grid (flat white T-frame) and Fut Grid (24mm / 32mm black-line groove) so you can easily reach fans, lights, and wiring anytime.",
-      points: [
-        "Plane Grid (15mm / 24mm flat white frame) for bright, clean rooms",
-        "Fut Grid (24mm / 32mm black-line groove) for sharp modern lines",
-        "Simple lift-out tiles for easy wiring, AC & light repairs",
-        "Works cleanly with acoustic fiber tiles and 2x2 LED panel lights"
-      ]
-    }
-  };
-
   function preselectServiceInForm(serviceName) {
     const selectEl = document.getElementById("service-required");
     if (!selectEl || !serviceName) return;
@@ -297,86 +263,7 @@
     });
   }
 
-  function initServiceModal(filterHandler) {
-    const modal = document.getElementById("service-modal");
-    if (!modal) return;
-
-    const closeBtn = document.getElementById("service-modal-close");
-    const imgEl = document.getElementById("service-modal-img");
-    const kickerEl = document.getElementById("service-modal-kicker");
-    const titleEl = document.getElementById("service-modal-title");
-    const descEl = document.getElementById("service-modal-desc");
-    const pointsEl = document.getElementById("service-modal-points");
-    const quoteBtn = document.getElementById("service-modal-quote");
-    const projectsBtn = document.getElementById("service-modal-projects");
-
-    let activeServiceKey = null;
-    let lastTrigger = null;
-
-    const openServiceModal = (key, triggerEl) => {
-      const data = SERVICE_DETAILS[key];
-      if (!data) return;
-
-      activeServiceKey = key;
-      lastTrigger = triggerEl || null;
-
-      // Use live rendered card image src in case filenames were mapped
-      const cardImg = triggerEl ? triggerEl.closest(".service-card")?.querySelector("img") : null;
-      imgEl.src = cardImg ? cardImg.getAttribute("src") : data.img;
-      imgEl.alt = data.alt;
-      kickerEl.textContent = data.kicker;
-      titleEl.textContent = data.title;
-      descEl.textContent = data.desc;
-      pointsEl.innerHTML = data.points.map((pt) => `<li>${pt}</li>`).join("");
-
-      modal.hidden = false;
-      requestAnimationFrame(() => modal.classList.add("is-open"));
-      document.body.classList.add("modal-open");
-      closeBtn.focus();
-    };
-
-    const closeServiceModal = () => {
-      modal.classList.remove("is-open");
-      document.body.classList.remove("modal-open");
-      window.setTimeout(() => {
-        modal.hidden = true;
-      }, 280);
-      if (lastTrigger) lastTrigger.focus();
-    };
-
-    document.querySelectorAll("[data-service-modal]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        openServiceModal(btn.dataset.serviceModal, btn);
-      });
-    });
-
-    closeBtn.addEventListener("click", closeServiceModal);
-    modal.addEventListener("click", (e) => {
-      if (e.target === modal) closeServiceModal();
-    });
-
-    quoteBtn.addEventListener("click", () => {
-      const data = SERVICE_DETAILS[activeServiceKey];
-      closeServiceModal();
-      if (data) preselectServiceInForm(data.formValue);
-    });
-
-    projectsBtn.addEventListener("click", () => {
-      const data = SERVICE_DETAILS[activeServiceKey];
-      closeServiceModal();
-      if (data && typeof filterHandler === "function") {
-        filterHandler(data.filterKey);
-      }
-      document.getElementById("projects")?.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth" });
-    });
-
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !modal.hidden) {
-        closeServiceModal();
-      }
-    });
-
-    // Also handle footer service quote links
+  function initQuoteServiceLinks() {
     document.querySelectorAll("[data-quote-service]").forEach((link) => {
       link.addEventListener("click", () => {
         preselectServiceInForm(link.dataset.quoteService);
@@ -661,8 +548,8 @@
     initIntro();
     initNavigation();
     initScrollReveals();
-    const galleryApi = initGalleryAndLightbox();
-    initServiceModal(galleryApi.applyFilter);
+    initGalleryAndLightbox();
+    initQuoteServiceLinks();
     initEnquiryForm();
   });
 })();

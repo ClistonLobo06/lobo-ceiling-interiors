@@ -1044,9 +1044,8 @@ body.hero-ready .hero-reveal {
 
 /* Grid Profiles Comparison (Plane Grid vs. Fut Grid) */
 .grid-profiles {
-  margin-top: clamp(3rem, 6vw, 4.5rem);
-  padding-top: clamp(2.5rem, 5vw, 3.75rem);
-  border-top: 1px solid var(--color-border-dark);
+  margin-top: 0;
+  padding-top: 0;
 }
 
 .grid-profiles-header {
@@ -1994,96 +1993,6 @@ a.contact-detail-card:hover {
   .lightbox-next {
     right: -3.75rem;
   }
-}
-
-/* Service Detail Modal */
-.service-modal-panel {
-  position: relative;
-  width: 100%;
-  max-width: 920px;
-  max-height: 90vh;
-  overflow-y: auto;
-  background-color: var(--color-white);
-  border: 1px solid rgba(198, 164, 107, 0.4);
-  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
-}
-
-.service-modal-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-}
-
-@media (min-width: 760px) {
-  .service-modal-grid {
-    grid-template-columns: 0.92fr 1.08fr;
-  }
-}
-
-.service-modal-media {
-  min-height: 260px;
-  background-color: var(--color-charcoal);
-}
-
-.service-modal-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.service-modal-body {
-  padding: clamp(1.75rem, 4vw, 2.75rem);
-}
-
-.service-modal-title {
-  font-family: var(--font-heading);
-  font-size: 2rem;
-  color: var(--color-charcoal);
-  margin-bottom: 0.85rem;
-}
-
-.service-modal-desc {
-  font-size: 0.98rem;
-  color: var(--color-ink-muted);
-  margin-bottom: 1.5rem;
-}
-
-.service-modal-subhead {
-  font-size: 0.76rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--color-charcoal);
-  margin-bottom: 0.85rem;
-}
-
-.service-modal-points {
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-  margin-bottom: 2rem;
-}
-
-.service-modal-points li {
-  position: relative;
-  padding-left: 1.25rem;
-  font-size: 0.92rem;
-  color: var(--color-ink-muted);
-}
-
-.service-modal-points li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.6em;
-  width: 6px;
-  height: 6px;
-  background-color: var(--color-gold);
-}
-
-.service-modal-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.85rem;
 }
 
 /* ==========================================================================

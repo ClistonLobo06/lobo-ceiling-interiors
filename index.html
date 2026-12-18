@@ -192,98 +192,14 @@
     <!-- Services Section -->
     <section id="services" class="section section-light">
       <div class="container">
-        <div class="section-header reveal-up">
-          <div class="section-header-left">
-            <p class="section-kicker">WHAT WE DO</p>
-            <h2 class="section-title">Our Ceiling Services</h2>
-          </div>
-          <p class="section-lead">
-            Whether you are building a home, a parish hall, or an office, we install neat, durable ceilings tailored to your space and budget.
-          </p>
-        </div>
-
-        <div class="services-grid">
-          <!-- Service 1: PVC Fiber Ceiling -->
-          <article class="service-card reveal-up" style="--stagger: 0s">
-            <div class="service-media">
-              <img
-                src="assets/images/service-pvc-fiber.jpg"
-                alt="Grooved interlocking PVC fiber ceiling panels in dark walnut, golden teak, and deep rosewood finishes"
-                loading="lazy"
-              />
-              <span class="service-index">01</span>
-            </div>
-            <div class="service-body">
-              <h3 class="service-title">PVC FIBER CEILING</h3>
-              <p class="service-desc">
-                Strong, water-resistant PVC fiber panels in wood-grain, fluted, and smooth finishes that stay clean with zero maintenance.
-              </p>
-              <ul class="service-spec-list" aria-label="PVC Fiber Ceiling varieties and finishes">
-                <li><strong>Wood-Grain Shades:</strong> Dark Walnut, Golden Teak &amp; Deep Rosewood</li>
-                <li><strong>Fluted &amp; Grooved Styles:</strong> Clean vertical and lined panel designs</li>
-                <li><strong>Plain, Glossy &amp; Marble Looks:</strong> White, Ivory, Stone &amp; Metallic strips</li>
-                <li><strong>Standard Sizes:</strong> 10&quot; &amp; 12&quot; wide planks (8mm–10mm thick)</li>
-                <li><strong>Built to Last:</strong> 100% waterproof &amp; termite-proof for homes, halls &amp; kitchens</li>
-              </ul>
-              <button
-                type="button"
-                class="service-link"
-                data-service-modal="pvc-fiber"
-                aria-label="Explore more about PVC Fiber Ceiling"
-              >
-                <span>Explore More</span>
-                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </button>
-            </div>
-          </article>
-
-          <!-- Service 2: Grid Ceiling -->
-          <article class="service-card reveal-up" style="--stagger: 0.12s">
-            <div class="service-media">
-              <img
-                src="assets/images/project-st-philomena-auditorium.jpg"
-                alt="Completed 2x2 grid ceiling installation with wood-finish PVC perimeter border"
-                loading="lazy"
-              />
-              <span class="service-index">02</span>
-            </div>
-            <div class="service-body">
-              <h3 class="service-title">GRID CEILING</h3>
-              <p class="service-desc">
-                Clean 2&times;2 grid ceiling tiles in classic Plane Grid and modern Black-Line Fut Grid styles — ideal for halls, churches, schools, and offices.
-              </p>
-              <ul class="service-spec-list" aria-label="Grid Ceiling systems and specifications">
-                <li><strong>Plane Grid Ceiling:</strong> Standard flat white grid frame (15mm / 24mm)</li>
-                <li><strong>Fut Grid (Black Line):</strong> Stylish recessed black-line groove (24mm / 32mm)</li>
-                <li><strong>Tile Options:</strong> Acoustic fiber, calcium silicate &amp; smooth laminated tiles</li>
-                <li><strong>Easy Access:</strong> Simple to lift tiles for fans, LED panel lights, AC &amp; wiring</li>
-                <li><strong>Fast, Clean Work:</strong> Ideal for large halls, auditoriums, shops &amp; offices</li>
-              </ul>
-              <button
-                type="button"
-                class="service-link"
-                data-service-modal="grid"
-                aria-label="Explore more about Grid Ceiling"
-              >
-                <span>Explore More</span>
-                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </button>
-            </div>
-          </article>
-        </div>
-
         <!-- Grid Ceiling Profiles Comparison: Plane Grid vs. Fut Grid -->
         <div class="grid-profiles reveal-up">
-          <div class="grid-profiles-header">
-            <div>
+          <div class="section-header">
+            <div class="section-header-left">
               <p class="section-kicker">CHOOSE YOUR GRID STYLE</p>
-              <h3 class="grid-profiles-title">Plane Grid vs. Fut Grid Ceiling</h3>
+              <h2 class="section-title">Plane Grid vs. Fut Grid Ceiling</h2>
             </div>
-            <p class="grid-profiles-lead">
+            <p class="section-lead">
               Pick between a smooth, flat white grid frame or a recessed black-line Fut groove depending on the look you want for your ceiling.
             </p>
           </div>
@@ -782,33 +698,6 @@
           <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
       </button>
-    </div>
-  </div>
-
-  <!-- Service Detail Modal -->
-  <div id="service-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="service-modal-title" hidden>
-    <div class="service-modal-panel">
-      <button type="button" id="service-modal-close" class="modal-close modal-close--dark" aria-label="Close service details">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
-        </svg>
-      </button>
-      <div class="service-modal-grid">
-        <div class="service-modal-media">
-          <img id="service-modal-img" src="" alt="" />
-        </div>
-        <div class="service-modal-body">
-          <p class="section-kicker" id="service-modal-kicker">SERVICE DETAILS</p>
-          <h3 id="service-modal-title" class="service-modal-title"></h3>
-          <p id="service-modal-desc" class="service-modal-desc"></p>
-          <h4 class="service-modal-subhead">Key Features &amp; Best Uses</h4>
-          <ul id="service-modal-points" class="service-modal-points"></ul>
-          <div class="service-modal-actions">
-            <a id="service-modal-quote" href="#contact" class="btn btn-dark">Request a Quote</a>
-            <button id="service-modal-projects" type="button" class="btn btn-gold-outline-dark">View Projects</button>
-          </div>
-        </div>
-      </div>
     </div>
   </div>
 
