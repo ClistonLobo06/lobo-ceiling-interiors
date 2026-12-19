@@ -48,7 +48,7 @@
 
 html {
   scroll-behavior: smooth;
-  font-size: 14px;
+  font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: clip;
@@ -56,13 +56,13 @@ html {
 
 @media (min-width: 768px) {
   html {
-    font-size: 15px;
+    font-size: 17px;
   }
 }
 
 @media (min-width: 1200px) {
   html {
-    font-size: 15.5px;
+    font-size: 18px;
   }
 }
 
@@ -275,8 +275,8 @@ ul {
   align-items: center;
   justify-content: center;
   gap: 0.65rem;
-  padding: 0.82rem 1.45rem;
-  font-size: 0.78rem;
+  padding: 0.85rem 1.5rem;
+  font-size: 0.84rem;
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -456,7 +456,7 @@ ul {
 }
 
 .brand-subtext {
-  font-size: 0.58rem;
+  font-size: 0.62rem;
   letter-spacing: 0.28em;
   color: rgba(245, 242, 236, 0.72);
   margin-top: 0.28rem;
@@ -475,7 +475,7 @@ ul {
 
 .nav-link {
   position: relative;
-  font-size: 0.82rem;
+  font-size: 0.86rem;
   font-weight: 400;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -517,7 +517,7 @@ ul {
 .nav-cta {
   display: none;
   padding: 0.68rem 1.35rem;
-  font-size: 0.74rem;
+  font-size: 0.78rem;
 }
 
 /* Animated Hamburger */
@@ -748,7 +748,7 @@ ul {
 
 .hero-title {
   font-family: var(--font-heading);
-  font-size: clamp(2.05rem, 5.4vw, 4.4rem);
+  font-size: clamp(2.25rem, 5.5vw, 4.5rem);
   font-weight: 500;
   line-height: 1.07;
   color: var(--color-white);
@@ -763,7 +763,7 @@ ul {
 }
 
 .hero-subtitle {
-  font-size: clamp(0.92rem, 1.35vw, 1.08rem);
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
   line-height: 1.7;
   color: rgba(245, 242, 236, 0.88);
   max-width: 540px;
@@ -885,7 +885,7 @@ body.hero-ready .hero-reveal {
 }
 
 .section-kicker {
-  font-size: 0.74rem;
+  font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.24em;
   text-transform: uppercase;
@@ -895,14 +895,14 @@ body.hero-ready .hero-reveal {
 
 .section-title {
   font-family: var(--font-heading);
-  font-size: clamp(1.65rem, 3.4vw, 2.75rem);
+  font-size: clamp(1.85rem, 3.5vw, 2.85rem);
   font-weight: 500;
   line-height: 1.14;
   letter-spacing: -0.01em;
 }
 
 .section-lead {
-  font-size: 0.96rem;
+  font-size: 1.02rem;
   color: var(--color-ink-muted);
   max-width: 480px;
 }
@@ -1179,14 +1179,14 @@ body.hero-ready .hero-reveal {
 
 .grid-profile-name {
   font-family: var(--font-heading);
-  font-size: 1.22rem;
+  font-size: 1.3rem;
   font-weight: 600;
   color: var(--color-charcoal);
   margin-bottom: 0.5rem;
 }
 
 .grid-profile-desc {
-  font-size: 0.91rem;
+  font-size: 0.96rem;
   color: var(--color-ink-muted);
   margin-bottom: 1rem;
 }
@@ -1202,7 +1202,7 @@ body.hero-ready .hero-reveal {
 .grid-profile-specs li {
   position: relative;
   padding-left: 1rem;
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   color: var(--color-ink);
 }
 
@@ -1245,7 +1245,7 @@ body.hero-ready .hero-reveal {
 .gypsum-highlights li {
   position: relative;
   padding-left: 0.95rem;
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   color: var(--color-ink);
 }
 
@@ -1329,7 +1329,7 @@ body.hero-ready .hero-reveal {
 }
 
 .gypsum-tag {
-  font-size: 0.62rem;
+  font-size: 0.68rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: var(--color-gold);
@@ -1338,7 +1338,7 @@ body.hero-ready .hero-reveal {
 
 .gypsum-title {
   font-family: var(--font-heading);
-  font-size: 0.92rem;
+  font-size: 0.98rem;
   font-weight: 500;
   line-height: 1.25;
   color: var(--color-white);
@@ -1347,12 +1347,12 @@ body.hero-ready .hero-reveal {
 
 @media (min-width: 640px) {
   .gypsum-title {
-    font-size: 1.05rem;
+    font-size: 1.1rem;
   }
 }
 
 .gypsum-action {
-  font-size: 0.66rem;
+  font-size: 0.72rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: rgba(245, 242, 236, 0.84);
